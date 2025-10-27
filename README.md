@@ -4,9 +4,9 @@ Prueba de diagnóstico que incluye un sistema de registro de productos.
 <br> La interfaz valida y guarda los datos en una base de datos.
 
 <hr>
-<img src="preview/referencia-formulario.png">
-<img src="preview/referencia-pgadmin4.png">
-<img src="preview/referencia-erd.png">
+<img src="https://i.imgur.com/RdyjTV0.png">
+<img src="https://i.imgur.com/Obu4A5f.png">
+<img src="https://i.imgur.com/vP3Vqgn.png">
 <hr>
 
 # Requerimientos
